@@ -1,0 +1,3 @@
+aiohttp==3.9.3
+pyyaml==6.0.1
+pytest==8.0.2  # For tests (optional for end-users)

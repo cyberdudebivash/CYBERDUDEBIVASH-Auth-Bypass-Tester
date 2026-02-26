@@ -1,0 +1,15 @@
+# Base image: Slim for production
+FROM python:3.12-slim
+
+# Set workdir
+WORKDIR /app
+
+# Copy files
+COPY . .
+
+# Install deps - Production: No cache
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Entry point
+ENTRYPOINT ["python", "auth_bypass_tester.py"]
+CMD ["--config", "config.yaml"]

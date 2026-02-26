@@ -1,0 +1,17 @@
+# CYBERDUDEBIVASH® Auth Bypass Tester Config - Gumroad Premium Edition
+target_urls:
+  - "https://example-ngfw.com/api"
+  - "https://example-grafana.com/dashboard"
+creds:
+  username: "admin"
+  password: "admin"
+proxy: null  # e.g., "http://proxy:8080"
+timeout: 10
+ssl_verify: true
+rate_limit: 0.5  # Delay between requests
+output_format: "json"  # or "csv"
+success_keywords:
+  - "authenticated"
+  - "welcome"
+  - "dashboard"
+  - "success"
